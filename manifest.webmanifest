@@ -1,0 +1,19 @@
+{
+  "name": "ZENZEE Personal Video Player",
+  "short_name": "ZENZEE Player",
+  "description": "Personal video player with four customizable HUD layouts.",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#070b18",
+  "theme_color": "#070b18",
+  "icons": [
+    {
+      "src": "./icons/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
